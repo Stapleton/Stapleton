@@ -1,4 +1,4 @@
-# 👋 Yo! I’m Stapleton, I am a 25 y/o Self-Taught Computer Scientist
+# 👋 Yo! I’m Stapleton, I am a Self-Taught Computer Scientist
 ### If doing it and learning it makes the dopamine go brr, then im gonna do it and learn it.
 
 I tried turning on the home computer at 2 years old. Filled up my first hard drive at 4.
@@ -8,13 +8,6 @@ Started my first 3 coding projects and working with the IT Admin in my High Scho
 Was a non-profit Server Administrator for Twitch Streamers at 16. Had 9 clients at peak.
 Built my first computer at 17. At 18 I started working with Java, C# and Typescript.
 Built 3 more computers at 19. Had my first long term stable homelab running on enterprise equipment at 20.
-
-I am learning proper CyberSec practices,
-teaching my college friends since their paid classes aren't doing a good job,
-writing tools for video games, learning how to make games with Godot,
-and blueprinting a new project for sending controller inputs over the local network.
-
-Does that count as a prodigy?
 
 <!---
 Stapleton/Stapleton is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
