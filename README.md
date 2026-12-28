@@ -28,7 +28,6 @@ Fastest Week Usage Burnout: `2 Claude Ultra subs in 12 hours`
 Slowest Week Usage Burnout: `7% of one Claude Ultra sub in 72 hours`  
 Longest Uptime: `Mail Server: 99.99% for 2 years and counting`  
 Highest Uptime: `HomeAssistant: 99.999% for 1 year`  
-Most Frames Transcoded per Second: `1800`  
 Highest Count of Movies in Plex: `2093`  
 Highest Count of TV Shows in Plex: `786`  
 Highest Count of Episodes in Plex: `36672`  
